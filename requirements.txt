@@ -1,0 +1,14 @@
+faiss-cpu
+rank-bm25
+sentence-transformers
+transformers
+datasets
+openai
+tqdm
+pandas
+numpy
+scikit-learn
+pyyaml
+ragas
+llama-index
+langchain

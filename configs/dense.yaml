@@ -1,0 +1,5 @@
+query: "What are the applications of RAG in NLP?"
+documents:
+  - "RAG combines retrieval and generation to improve factual accuracy."
+  - "It retrieves documents from a knowledge base to ground LLM responses."
+  - "RAG is widely used in question answering and knowledge-intensive tasks."
